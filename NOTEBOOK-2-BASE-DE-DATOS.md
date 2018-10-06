@@ -1,26 +1,26 @@
-LUIS GUZMAN BASTIDAS
+# LUIS GUZMAN BASTIDAS
 
-NOTEBOOK 2:
+#NOTEBOOK 2:
 
-EJERCICIO 1:
-EJERCICIO 2:
-EJERCICIO 3:
-3.1
-mysql> select title from film limit 10;
-+------------------+
-| title            |
-+------------------+
-| ACADEMY DINOSAUR |
-| ACE GOLDFINGER   |
-| ADAPTATION HOLES |
-| AFFAIR PREJUDICE |
-| AFRICAN EGG      |
-| AGENT TRUMAN     |
-| AIRPLANE SIERRA  |
-| AIRPORT POLLOCK  |
-| ALABAMA DEVIL    |
-| ALADDIN CALENDAR |
-+------------------+
+#EJERCICIO 1:
+#EJERCICIO 2:
+#EJERCICIO 3:
+#3.1
+#mysql> select title from film limit 10;
+#+------------------+
+#| title            |
+#+------------------+
+#| ACADEMY DINOSAUR |
+#| ACE GOLDFINGER   |
+#| ADAPTATION HOLES |
+#| AFFAIR PREJUDICE |
+#| AFRICAN EGG      |
+#| AGENT TRUMAN     |
+#| AIRPLANE SIERRA  |
+#| AIRPORT POLLOCK  |
+#| ALABAMA DEVIL    |
+#| ALADDIN CALENDAR |
+#+------------------+
 10 rows in set (0.01 sec)
 /////////////////////////////////
 3.2
